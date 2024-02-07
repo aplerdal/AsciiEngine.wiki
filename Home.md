@@ -32,6 +32,9 @@ Example Usage:\
 ### textInput
 `string textInput`\
 The combined string of all keyboard inputs.\
-`SDL_StartTextInput(); //enables text input reading
+Example Usage:
+```
+SDL_StartTextInput(); //enables text input reading
 string textBox = textInput
-SDL_StopTextInput(); //disables text input reading`
+SDL_StopTextInput(); //disables text input reading
+```
