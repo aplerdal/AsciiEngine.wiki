@@ -1,5 +1,5 @@
 # AsciiEngine Docs
-Incomplete as of 2/7/24\
+**Incomplete as of 2/7/24**\
 This will probably not be updated at the same speed as the code. If you notice any differences create an issue. Thanks!
 
 ## Table of Contents:
