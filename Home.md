@@ -2,14 +2,13 @@
 This will probably not be updated at the same speed as the code. If you notice any differences create an issue. Thanks!
 
 ## Table of Contents:
-* [Engine](#-Engine)
+* Engine
   * Variables
   * Function
 * Screen
   * Variables
   * Functions
-* [Debug](##-test-header)
-
+* Debug
 
 # Engine
 All of the functions and public variables defined inside of the Engine class
@@ -30,3 +29,9 @@ Example Usage:\
 Items are true if the key is held down.\
 Example Usage:\
 `bool aHeld = keyDown[(int)SDL_Keycode.SDLK_A]`
+### textInput
+`string textInput`\
+The combined string of all keyboard inputs.\
+`SDL_StartTextInput(); //enables text input reading
+string textBox = textInput
+SDL_StopTextInput(); //disables text input reading`
